@@ -16,6 +16,30 @@ const DonatePage = () => {
   });
 
   const submitDetail = async () => {
+
+    // ✅ VALIDATION (alternateNumber optional)
+    if (
+      !data.name ||
+      !data.number ||
+      !data.address ||
+      !data.email ||
+      !data.items ||
+      !data.quantity
+    ) {
+      alert("Please fill all required fields");
+      return;
+    }
+
+    if (data.number.length !== 10) {
+      alert("Phone number must be 10 digits");
+      return;
+    }
+
+    if (isNaN(data.quantity) || Number(data.quantity) <= 0) {
+      alert("Quantity must be a valid number");
+      return;
+    }
+
     const response = await fetch("http://localhost:8080/donationDetail", {
       method: "POST",
       headers: {
@@ -39,25 +63,28 @@ const DonatePage = () => {
       <form>
         <h2>Caring Hands - Food Donation Form</h2>
         <br />
-        <input onChange={(e) => setData((prev) => ({ ...prev, name: e.target.value }))} placeholder="Full Name" />
+        <input onChange={(e) => setData((p) => ({ ...p, name: e.target.value }))} placeholder="Full Name" />
         <br />
-        <input onChange={(e) => setData((prev) => ({ ...prev, number: e.target.value }))} placeholder="Phone Number" />
+        <input onChange={(e) => setData((p) => ({ ...p, number: e.target.value }))} placeholder="Phone Number" />
         <br />
-        <input onChange={(e) => setData((prev) => ({ ...prev, alternateNumber: e.target.value }))} placeholder="Alternate Phone Number" />
+        <input onChange={(e) => setData((p) => ({ ...p, alternateNumber: e.target.value }))} placeholder="Alternate Phone Number" />
         <br />
-        <input onChange={(e) => setData((prev) => ({ ...prev, address: e.target.value }))} placeholder="Address" />
+        <input onChange={(e) => setData((p) => ({ ...p, address: e.target.value }))} placeholder="Address" />
         <br />
-        <input onChange={(e) => setData((prev) => ({ ...prev, email: e.target.value }))} placeholder="Email Id" />
+        <input onChange={(e) => setData((p) => ({ ...p, email: e.target.value }))} placeholder="Email Id" />
         <br />
-        <input onChange={(e) => setData((prev) => ({ ...prev, items: e.target.value }))} placeholder="Items" />
+        <input onChange={(e) => setData((p) => ({ ...p, items: e.target.value }))} placeholder="Items" />
         <br />
-        <input onChange={(e) => setData((prev) => ({ ...prev, quantity: e.target.value }))} placeholder="Quantity" />
+        <input onChange={(e) => setData((p) => ({ ...p, quantity: e.target.value }))} placeholder="Quantity" />
         <br />
-        <button onClick={submitDetail} className='submitBtn' type="button">Submit</button>
+
+        <button onClick={submitDetail} className="submitBtn" type="button">
+          Submit
+        </button>
       </form>
-      <Footer/>
+
+      <Footer />
     </div>
-    
   );
 };
 

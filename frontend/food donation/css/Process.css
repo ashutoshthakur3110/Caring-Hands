@@ -19,7 +19,7 @@
     width: 70px;
     position: relative;
     left: 40rem;
-    bottom: 7.4rem;
+    bottom: 7.9rem;
     background-color: #ffde8a;
     border-radius: 3rem;
 }
@@ -28,7 +28,7 @@
     width: 70px;
     position: relative;
     left: 70rem;
-    bottom: 14.8rem;
+    bottom: 16.3rem;
     background-color: #ffde8a;
     border-radius: 3rem;
 }
@@ -47,6 +47,8 @@
 
 .font1{
     margin-left: 9.7rem;
+    position: relative;
+    bottom: 0.6rem;
     color: #004900;
     font-family: garamond;
     cursor: pointer;
@@ -55,14 +57,14 @@
 .font2{
     margin-left: 37.8rem;
     position: relative;
-    bottom: 7.4rem;
+    bottom: 8.6rem;
     font-family: garamond;
     color: #004900;
 }
 
 .font3{
     position: relative;
-    bottom: 13.8rem;
+    bottom: 15rem;
     margin-left: 68.2rem;
     color: #004900;
     font-family: garamond;

@@ -6,24 +6,24 @@
 #logo{
     height: 2.2rem;
     position: relative;
-    margin-bottom: -1.9rem;
+    margin-bottom: -2.3rem;
     left: -3rem;
     
     
 }
 
 .dashboard{
-    color: #005e00;
+    /* color: #005e00; */
     font-family: garamond;
     padding-left: 7rem;
-    padding-top: 13px;
+    /* padding-top: 4px; */
     font-weight: bold;
-    background-color: #faf3e1;
+    /* background-color: #faf3e1; */
 }
 
 .buttons{
     position: relative;
-    bottom: 23px;
+    bottom: 33px;
     padding-left: 38rem;
     display: flex;
     gap: 60px;

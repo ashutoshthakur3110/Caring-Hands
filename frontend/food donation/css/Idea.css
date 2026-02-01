@@ -58,7 +58,7 @@
   font-weight: bold;
   color: #005e00;
   position: relative;
-  bottom: 25.5rem;
+  bottom: 27rem;
   padding-left: 63.4rem;
   transition: transform 0.3s ease;
 }
@@ -66,7 +66,7 @@
 .served{
     font-family: garamond; 
     position: relative;
-    bottom: 29rem; 
+    bottom: 31.5rem; 
     padding-left: 61.3rem;
     font-size: larger;
     font-weight: bold;
@@ -79,8 +79,8 @@
     font-weight: bold;
     color: #005e00;
     position: relative;
-    bottom: 10.6rem;
-    padding-left: 51.8rem;
+    bottom: 12rem;
+    padding-left: 51.7rem;
     transition: transform 0.3s ease;
 
 }
@@ -88,7 +88,7 @@
 .cities{
     font-family: garamond; 
     position: relative;
-    bottom: 13.8rem; 
+    bottom: 16rem; 
     padding-left: 51.1rem;
     font-size: larger;
     font-weight: bold;
@@ -101,7 +101,7 @@ font-size: 24px;
     font-weight: bold;
     color: #005e00;
     position: relative;
-    bottom: 11.3rem;
+    bottom: 14rem;
     padding-left: 74.8rem;
     transition: transform 0.3s ease;
 
@@ -110,7 +110,7 @@ font-size: 24px;
 .volunteer{
     font-family: garamond; 
     position: relative;
-    bottom: 14.3rem; 
+    bottom: 18rem; 
     padding-left: 73rem;
     font-size: larger;
     font-weight: bold;

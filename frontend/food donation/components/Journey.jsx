@@ -1,10 +1,13 @@
-// Journey.jsx
+
 import '../css/Journey.css'
 
 const Journey = () => {
     return(
-        <div className='Journey' id="journey"> {/* ✅ id added */}
+        <div className='Journey' id="journey">
             <h2 className='header'>Our Journey</h2>
+            <img className='journeyImg1' src='public/journeyimg1.jpg'></img>
+            <img className='journeyImg2' src='public/journeyimg2.jpg'></img>
+            <img className='journeyImg3' src='public/journeyimg3.jpg'></img>
             <p className='ourJourney'>
                 Our journey began with a simple yet powerful idea — no one should sleep hungry. 
                 What started as a small initiative among friends soon transformed into a movement. 
@@ -17,6 +20,7 @@ const Journey = () => {
                 This journey is not just about food — it’s about dignity, empathy, and building a 
                 more caring society. And we’re just getting started.
             </p>
+            
         </div>
     )
 }
