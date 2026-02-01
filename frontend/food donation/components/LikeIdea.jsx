@@ -7,6 +7,7 @@ const LikeIdea = () => {
         <div className='LikeIdea'>
         <h1>Like the Idea? Join the Caring Hands <button className='join' onClick={() => navigate("/joinow")}>Join Now</button></h1>
         
+        
         </div>
     )
 }
